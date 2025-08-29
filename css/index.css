@@ -1,0 +1,41 @@
+.nav-link{
+    font-size: 20px !important;
+    color: rgba(0, 0, 0, 0.767);
+    font-weight: 600;
+}
+.carousel-indicators [data-bs-target] {
+    height: 7px !important;
+    background-color: orange;
+    border: 0;
+    border-radius: 5px;
+}
+.carousel-indicators .active{
+    width: 50px !important;
+}
+
+.text-decoration-none{
+    color: orange;
+}
+.card{
+    border: 0 !important;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+span {
+    display: block;
+    height: 5px;
+    width: 150px;
+    margin: auto;
+    border-radius: 5px;
+    background-color: orange;
+}
+.cat-item{
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.716);
+    padding: 20px;
+    display: block;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+.cat-item img{
+    margin: auto;
+    display: block;
+}
